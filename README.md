@@ -71,7 +71,7 @@ Before creating any cloud resources, I configured a billing budget in Google Clo
 ![VM Running](screenshots/1.1.png)
 ![VM Running](screenshots/1.2.png)
 ![VM Running](screenshots/1.3.png)
-![VM Running](screenshots/1.4-vm-running.png)
+![VM Running](screenshots/1.4.png)
 
 ### 2️⃣ Step 2 - Connect via SSH
 Connected to the instance using the browser-based SSH terminal.
