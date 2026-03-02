@@ -54,7 +54,7 @@ Before creating any cloud resources, I configured a billing budget in Google Clo
 4. Enabled email alerts for cost monitoring
 
 📸 Screenshot:
-![Cost Control](screenshots/0-budget-alert)
+![Cost Control](screenshots/0-budget-alert.png)
 
 
 ### 1️⃣ Step 1 – Create Virtual Machine Instance
