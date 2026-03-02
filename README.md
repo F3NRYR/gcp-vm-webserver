@@ -148,26 +148,20 @@ Stopped the VM instance to avoid unnecessary charges.
 ![Stopped VM](screenshots/6-stop-vm.png)
 
 
-## 🧠 What I Demonstrated:
+---
 
-- How cloud virtual machines work
-- How to connect to remote servers
-- Basic Linux command usage
-- How services are managed in Linux
-- How to deploy a simple web server in the cloud
-- How to Configure a custom HTML page
-- Budgeting
-- Cost Control
+
+## 📌 Key Skills Demonstrated
+
+- Cloud Infrastructure Provisioning (GCP Compute Engine)
+- Linux System Administration
+- Web Server Deployment (Nginx)
+- Service Management (systemctl)
+- Cost Governance & Budgeting
+- Documentation & Version Control (Git/GitHub)
 
 ---
 
-## 💡 Future Improvements
-
-- Set up HTTPS with SSL
-- Use Infrastructure as Code (Terraform)
-- Automate deployment with scripts
-
----
 
 ## ✅ Project Status
 
